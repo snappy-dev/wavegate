@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or the manifests, please cite the paper below."
+title: "WaveGate: Frozen-Expert Fusion for Unified Physical-Digital Face Attack Detection"
+authors:
+  - family-names: Lee
+    given-names: Gyeongmin
+    affiliation: "Yonsei University"
+    email: rush2world@yonsei.ac.kr
+  - family-names: Lee
+    given-names: Gwiok
+    affiliation: "Yonsei University"
+  - family-names: Ko
+    given-names: Junseok
+    affiliation: "Yonsei University"
+  - family-names: Lee
+    given-names: SeoungHee
+    affiliation: "Yonsei University"
+  - family-names: Kwon
+    given-names: Taekyoung
+    affiliation: "Yonsei University"
+    email: taekyoung@yonsei.ac.kr
+preferred-citation:
+  type: conference-paper
+  title: "WaveGate: Frozen-Expert Fusion for Unified Physical-Digital Face Attack Detection"
+  authors:
+    - family-names: Lee
+      given-names: Gyeongmin
+    - family-names: Lee
+      given-names: Gwiok
+    - family-names: Ko
+      given-names: Junseok
+    - family-names: Lee
+      given-names: SeoungHee
+    - family-names: Kwon
+      given-names: Taekyoung
+  collection-title: "Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)"
+  year: 2027
+license: MIT
